@@ -1,0 +1,6 @@
+.env
+.env.*
+.obsidian/
+__pycache__/
+node_modules/
+*.blend1
